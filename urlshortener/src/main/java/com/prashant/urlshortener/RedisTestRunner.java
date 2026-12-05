@@ -4,7 +4,7 @@ import org.springframework.boot.CommandLineRunner;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Component;
 
-@Component
+
 public class RedisTestRunner implements CommandLineRunner {
 
     private final RedisTemplate<String, String> redisTemplate;
